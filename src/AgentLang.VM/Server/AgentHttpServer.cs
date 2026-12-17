@@ -13,7 +13,7 @@ namespace AgentLang.VM.Server;
 
 public sealed class AgentHttpServer : IDisposable
 {
-    public const string ServerVersion = "1.0.0-rc.2";
+    public const string ServerVersion = "1.0.0";
     private readonly HttpListener _listener = new();
     private readonly AgentVirtualMachine _vm;
     private readonly DateTimeOffset _startTime = DateTimeOffset.UtcNow;

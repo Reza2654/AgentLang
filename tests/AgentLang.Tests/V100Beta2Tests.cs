@@ -155,6 +155,6 @@ public class V100Beta2Tests
     [Fact]
     public void Program_Version_Matches_V100PreReleaseSeries()
     {
-        Assert.StartsWith("1.0.0-", Program.Version);
+        Assert.StartsWith("1.0.0", Program.Version);
     }
 }

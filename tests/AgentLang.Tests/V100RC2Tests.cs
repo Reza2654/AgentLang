@@ -239,13 +239,13 @@ public class V100RC2Tests
         string outputText = Encoding.UTF8.GetString(outputStream.ToArray());
         Assert.Contains("\"id\":8", outputText);
         Assert.Contains("agentlang-lsp", outputText);
-        Assert.Contains("\"version\":\"1.0.0-rc.2\"", outputText);
+        Assert.Contains($"\"version\":\"{Program.Version}\"", outputText);
     }
 
     [Fact]
-    public void VersionAlignment_AcrossAllComponents_Is100Rc2()
+    public void VersionAlignment_AcrossAllComponents_Is100()
     {
-        Assert.Equal("1.0.0-rc.2", Program.Version);
-        Assert.Equal("1.0.0-rc.2", AgentHttpServer.ServerVersion);
+        Assert.Equal("1.0.0", Program.Version);
+        Assert.Equal("1.0.0", AgentHttpServer.ServerVersion);
     }
 }

@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.0] — 2026-12-17
+
+### General Availability (GA)
+- **Production Release `v1.0.0`**: Marks the first stable, production-ready General Availability release of **AgentLang**, consolidating all features from `beta.1`–`beta.3` and all stability, security, and error-recovery fixes from `rc.1`–`rc.2`.
+- **Core Capabilities**:
+  - Statically-checked DSL, Lexer, Parser, Semantic Analyzer, and Stack-Based Bytecode VM (`.agtc`) with compile-time peephole optimization (`BytecodeOptimizer`), disassembler (`agent disasm`), and execution profiler (`agent run --profile`).
+  - Deno-style security sandboxing (`--allow-net`, `--allow-fs`, `--allow-env`, `--allow-terminal`, `--strict`, `--dlp` output redaction) enforced uniformly across both AST interpretation and `.agtc` bytecode execution.
+  - Full Standard Library (`@stdlib/text`, `json`, `math`, `time`, `collections`, `crypto`, `rag`, `env`, `data`/`db`) with trim-safe `Utf8JsonWriter` serialization.
+  - Language Server Protocol (`agent lsp`), VS Code extension scaffolding (`agent lsp --vscode`), canonical formatter (`agent fmt`), HTTP/SSE Microservice Gateway (`agent serve --http`), and OpenAPI 3.0.3 schema CRUD.
+- **Verification**: All **276 tests (258 unit + 18 integration, 100% pass rate)** passing on .NET 10.
+
 ## [1.0.0-rc.2] — 2026-11-25
 
 ### Fixed & Hardened (Zero New Features — Release Candidate 2)

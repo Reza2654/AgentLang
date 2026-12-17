@@ -191,7 +191,7 @@ public sealed class AgentLspServer
             serverInfo = new
             {
                 name = "agentlang-lsp",
-                version = "1.0.0-rc.2"
+                version = "1.0.0"
             }
         };
 

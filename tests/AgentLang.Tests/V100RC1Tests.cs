@@ -95,7 +95,7 @@ public class V100RC1Tests
     [Fact]
     public void VersionAlignment_AcrossAllComponents_Is100Series()
     {
-        Assert.StartsWith("1.0.0-", Program.Version);
-        Assert.StartsWith("1.0.0-", AgentHttpServer.ServerVersion);
+        Assert.StartsWith("1.0.0", Program.Version);
+        Assert.StartsWith("1.0.0", AgentHttpServer.ServerVersion);
     }
 }
