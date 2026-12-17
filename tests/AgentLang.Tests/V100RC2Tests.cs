@@ -16,6 +16,7 @@ using Xunit;
 
 namespace AgentLang.Tests;
 
+[Collection("ConsoleRedirect")]
 public class V100RC2Tests
 {
     [Fact]

@@ -8,6 +8,7 @@ using Xunit;
 
 namespace AgentLang.Tests;
 
+[Collection("ConsoleRedirect")]
 public class V061Tests
 {
     private static (Parser.Parser parser, ProgramNode program, SemanticAnalyzer semantic) ParseAndAnalyze(string code)
